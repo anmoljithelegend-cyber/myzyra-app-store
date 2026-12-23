@@ -4,13 +4,13 @@
     "name": "Jovix",
     "packageName": "com.myzyra.jovix",
     "developer": "Anmol Ji",
-    "version": "1.1.0",
-    "versionCode": 2,
-    "size": "18.5 MB",
+    "version": "1.2.0",
+    "versionCode": 3,
+    "size": "18.8 MB",
     "category": "Social",
     "rating": 4.9,
     "iconUrl": "https://githubusercontent.com",
-    "description": "Jovix v1.1.0 - Now with Live Audio & Video Calling, Instant Notifications, and Direct Video Sharing!",
-    "downloadUrl": "https://github.com/anmoljithelegend-cyber/myzyra-app-store/releases/download/v1.0/app-debug.apk"
+    "description": "Jovix v1.2.0 - Direct Video File Sharing, Full-Screen DM Video Player, Audio/Video Calls & Auto Reels!",
+    "downloadUrl": "https://github.com/anmoljithelegend-cyber/jovix-android/actions/runs/51214294845/job/158188365436"
   }
 ]
